@@ -1,0 +1,18 @@
+==========================================
+       STUDENT GRADE CALCULATION
+==========================================
+
+Enter Student Name: Rahul
+Enter marks for Subject 1: 85
+Enter marks for Subject 2: 78
+Enter marks for Subject 3: 92
+Enter marks for Subject 4: 88
+Enter marks for Subject 5: 80
+
+------------- RESULT ----------------
+Student Name : Rahul
+Total Marks  : 423.0 / 500
+Average      : 84.60%
+Grade        : A
+Status       : PASS
+-------------------------------------
